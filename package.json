@@ -1,0 +1,12 @@
+{
+  "name": "home3d-dashboard",
+  "version": "1.14.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "esbuild src/home3d-dashboard.js --bundle --minify --format=iife --target=es2020 --loader:.webp=dataurl --outfile=home3d-dashboard.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
