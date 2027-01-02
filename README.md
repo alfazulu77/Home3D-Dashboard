@@ -2,7 +2,7 @@
 
 ![Home3D Dashboard](images/icon.png)
 
-**v1.15.0** · [Italiano](#italiano) · [English](#english)
+**v1.16.0** · [Italiano](#italiano) · [English](#english)
 
 **🎨 [Scarica i temi per Home3D / Get the themes for Home3D](https://github.com/alfazulu77/Home3D-Theme)**
 
@@ -27,6 +27,14 @@
 Una plancia per Home Assistant in una sola card: la casa disegnata in alto, i contatori, le stanze a riquadri e il collegamento alla casa 3D di [Home3D](https://github.com/alfazulu77/Home3D). Si adatta da sola a telefono, tablet e PC e si configura dallo schermo, senza scrivere codice.
 
 ### 🆕 Novità e come si usano
+
+**1.16.0 – In atto adesso**
+
+- Sotto la casa compare **In atto adesso**: le luci accese che un'automazione spegnerà da sola, con l'ora di accensione, l'ora di spegnimento e quanto manca (es. accese al tramonto, spente alle 06:00), più i timer in corso. Se non c'è niente in atto la sezione non si vede.
+- Nella scheda **Automazioni** c'è anche **Nelle prossime 24 ore**. Un tocco su una riga apre l'automazione.
+- Legge gli orari fissi e quelli di alba e tramonto, anche con `choose`, `if`, attese e script. Dove c'è una condizione che non si può prevedere scrive «se le condizioni sono vere».
+- L'**ora di spegnimento** si vede anche sulle luci, nello stesso posto dei timer: sulla casa disegnata, in alto, nel riquadro e nella scheda della stanza. Si toglie da **Personalizza → Testata e contatori → Ora di spegnimento sulle luci**. Con [Home3D](https://github.com/alfazulu77/Home3D) 1.13.0 si vede anche nella casa 3D.
+- La sezione si nasconde da **Personalizza → Testata e contatori** oppure con `programs: false`. Le automazioni le legge solo un amministratore; gli altri utenti vedono il riassunto salvato nei dati di Home Assistant (`home3d_programs`).
 
 **1.15.0 – Cantina e piano interrato**
 - Una stanza sottoterra si disegna sotto il livello del prato, con il taglio del terreno: sotto la casa oppure sotto il garage. Si vede con la casa aperta.
@@ -118,7 +126,7 @@ La casa di Home3D può cambiare aspetto con il pacchetto **[Home3D – Temi](htt
 ### Installazione a mano
 
 1. Copia `home3d-dashboard.js` in `/config/www/`.
-2. Impostazioni → Plance → ⋮ → Risorse → Aggiungi: `/local/home3d-dashboard.js?v=1.15.0`, tipo *Modulo JavaScript*.
+2. Impostazioni → Plance → ⋮ → Risorse → Aggiungi: `/local/home3d-dashboard.js?v=1.16.0`, tipo *Modulo JavaScript*.
 3. Per la parte 3D installa anche Home3D. Senza, la plancia funziona lo stesso.
 4. Crea una vista di tipo *Pannello (scheda singola)* con questa card:
 
@@ -205,6 +213,14 @@ Cancelli e riscaldamento chiedono un secondo tocco. Nascondere un comando a un u
 A Home Assistant dashboard in a single card: your house drawn at the top, counters, room tiles and a link to the [Home3D](https://github.com/alfazulu77/Home3D) 3D house. It adapts to phone, tablet and desktop and is set up on screen, with no code.
 
 ### 🆕 What's new and how to use it
+
+**1.16.0 – Running now**
+
+- Below the house you get **Running now**: lights that are on and that an automation will turn off by itself, with the time they came on, the time they go off and how long is left (e.g. on at sunset, off at 06:00), plus running timers. The section is hidden when nothing is running.
+- The **Automations** sheet also shows **In the next 24 hours**. Tap a row to open the automation.
+- It reads fixed times and sunrise/sunset, also inside `choose`, `if`, waits and scripts. When a condition cannot be predicted it says “if its conditions are met”.
+- The **switch-off time** also shows on the lights, in the same places as timers: on the drawn house, at the top, on the tile and in the room sheet. Turn it off in **Customise → Header and counters → Switch-off time on lights**. With [Home3D](https://github.com/alfazulu77/Home3D) 1.13.0 it shows in the 3D house too.
+- Hide the section from **Customise → Header and counters** or with `programs: false`. Only an administrator can read automations; other users see the saved summary, kept in Home Assistant's own data (`home3d_programs`).
 
 **1.15.0 – Cellar and basement**
 - An underground room is drawn below the lawn, with the ground cut open: under the house or under the garage. Visible with the house open.
@@ -296,7 +312,7 @@ The Home3D house can change its look with the **[Home3D – Themes](https://gith
 ### Manual install
 
 1. Copy `home3d-dashboard.js` to `/config/www/`.
-2. Settings → Dashboards → ⋮ → Resources → Add: `/local/home3d-dashboard.js?v=1.15.0`, type *JavaScript module*.
+2. Settings → Dashboards → ⋮ → Resources → Add: `/local/home3d-dashboard.js?v=1.16.0`, type *JavaScript module*.
 3. For the 3D part install Home3D too. The dashboard also works without it.
 4. Create a *Panel (single card)* view with this card:
 
@@ -410,6 +426,7 @@ Linked cards use **the settings they already have** in your dashboards: colours,
 
 ## Versioni / Changelog
 
+- **1.16.0** – sezione «In atto adesso» e prossime 24 ore delle automazioni (`programs`) / running now and next 24 hours of automations
 - **1.15.0** – piano interrato sotto la casa o sotto il garage (`rooms[].under_garage`), icona cantina / basement drawn under the house or the garage, cellar icon
 - **1.14.0** – gli oggetti della casa disegnata si trascinano dove vuoi (`positions`); scelta migliore delle zone esterne / items of the drawn house can be dragged anywhere (`positions`); better choice of outdoor areas
 - **1.13.0** – zone esterne con fari, lampadine e sensori; luci di Natale esterne; timer negli script; sensori di movimento segnati a mano / outdoor areas with floodlights, string lights and sensors; outdoor Christmas lights; timers in scripts; motion sensors marked by hand
