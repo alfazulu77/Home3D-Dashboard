@@ -2,7 +2,7 @@
 
 ![Home3D Dashboard](images/icon.png)
 
-**v1.14.0** · [Italiano](#italiano) · [English](#english)
+**v1.15.0** · [Italiano](#italiano) · [English](#english)
 
 **🎨 [Scarica i temi per Home3D / Get the themes for Home3D](https://github.com/alfazulu77/Home3D-Theme)**
 
@@ -27,6 +27,11 @@
 Una plancia per Home Assistant in una sola card: la casa disegnata in alto, i contatori, le stanze a riquadri e il collegamento alla casa 3D di [Home3D](https://github.com/alfazulu77/Home3D). Si adatta da sola a telefono, tablet e PC e si configura dallo schermo, senza scrivere codice.
 
 ### 🆕 Novità e come si usano
+
+**1.15.0 – Cantina e piano interrato**
+- Una stanza sottoterra si disegna sotto il livello del prato, con il taglio del terreno: sotto la casa oppure sotto il garage. Si vede con la casa aperta.
+- Nuova icona **cantina**, con scaffali, conserve, vino e botte.
+- *Come*: **Personalizza → Aggiungi una stanza**. In **Piano o zona** scrivi `Interrato` (valgono anche `Cantina`, `Taverna`, `Seminterrato`), scegli l'icona e, se serve, attiva **Opzioni → Sotto il garage**. In YAML: `under_garage: true` nella stanza.
 
 **1.14.0 – Sposta gli oggetti**
 - Mobili, lampade, quadri, tappeti, albero, auto, pali con i fari, abete e presepe si trascinano dove vuoi. In casa ogni oggetto resta nella sua stanza.
@@ -113,7 +118,7 @@ La casa di Home3D può cambiare aspetto con il pacchetto **[Home3D – Temi](htt
 ### Installazione a mano
 
 1. Copia `home3d-dashboard.js` in `/config/www/`.
-2. Impostazioni → Plance → ⋮ → Risorse → Aggiungi: `/local/home3d-dashboard.js?v=1.14.0`, tipo *Modulo JavaScript*.
+2. Impostazioni → Plance → ⋮ → Risorse → Aggiungi: `/local/home3d-dashboard.js?v=1.15.0`, tipo *Modulo JavaScript*.
 3. Per la parte 3D installa anche Home3D. Senza, la plancia funziona lo stesso.
 4. Crea una vista di tipo *Pannello (scheda singola)* con questa card:
 
@@ -201,6 +206,11 @@ A Home Assistant dashboard in a single card: your house drawn at the top, counte
 
 ### 🆕 What's new and how to use it
 
+**1.15.0 – Cellar and basement**
+- An underground room is drawn below the lawn, with the ground cut open: under the house or under the garage. Visible with the house open.
+- New **cellar** icon, with shelves, jars, wine and a barrel.
+- *How*: **Customise → Add a room**. In **Floor or area** type `Basement` (`Cellar` works too), pick the icon and, if needed, turn on **Options → Under the garage**. In YAML: `under_garage: true` on the room.
+
 **1.14.0 – Move the items**
 - Furniture, lamps, pictures, rugs, tree, car, floodlight poles, fir and nativity can be dragged where you like. Indoors each item stays in its room.
 - *How*: **Customise → Move the items**, drag and **Save**. The arrow undoes the last move, **Put back** restores the initial layout. Phone and large screen keep separate positions; they apply to every user.
@@ -286,7 +296,7 @@ The Home3D house can change its look with the **[Home3D – Themes](https://gith
 ### Manual install
 
 1. Copy `home3d-dashboard.js` to `/config/www/`.
-2. Settings → Dashboards → ⋮ → Resources → Add: `/local/home3d-dashboard.js?v=1.14.0`, type *JavaScript module*.
+2. Settings → Dashboards → ⋮ → Resources → Add: `/local/home3d-dashboard.js?v=1.15.0`, type *JavaScript module*.
 3. For the 3D part install Home3D too. The dashboard also works without it.
 4. Create a *Panel (single card)* view with this card:
 
@@ -400,6 +410,7 @@ Linked cards use **the settings they already have** in your dashboards: colours,
 
 ## Versioni / Changelog
 
+- **1.15.0** – piano interrato sotto la casa o sotto il garage (`rooms[].under_garage`), icona cantina / basement drawn under the house or the garage, cellar icon
 - **1.14.0** – gli oggetti della casa disegnata si trascinano dove vuoi (`positions`); scelta migliore delle zone esterne / items of the drawn house can be dragged anywhere (`positions`); better choice of outdoor areas
 - **1.13.0** – zone esterne con fari, lampadine e sensori; luci di Natale esterne; timer negli script; sensori di movimento segnati a mano / outdoor areas with floodlights, string lights and sensors; outdoor Christmas lights; timers in scripts; motion sensors marked by hand
 - **1.12.0** – tempo che resta alle luci con il timer (`rooms[].lights[].off_after`, `timer`, `motion`), lucina quando c'è movimento, addobbi in soggiorno collegati alle feste di Home3D (`decorations`) / time left on lights with a timer, a small light when there is motion, living-room decorations linked to Home3D parties

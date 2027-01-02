@@ -1,5 +1,5 @@
 /* Simula presenza: l'automazione e la serata di esempio usano le stesse tabelle / presence simulation: the automation and the sample evening share the same tables */
-export const ZONE = { cucina: 'c', soggiorno: 'g', tv: 'g', mansarda: 'g', camera: 'n', cameretta: 'n', bagno: 'b', antibagno: 'p', scale: 'p', lavanderia: 'p', ripostiglio: 'p', soffitta: 'p' };
+export const ZONE = { cucina: 'c', soggiorno: 'g', tv: 'g', mansarda: 'g', camera: 'n', cameretta: 'n', bagno: 'b', antibagno: 'p', scale: 'p', lavanderia: 'p', ripostiglio: 'p', soffitta: 'p', cantina: 'p' };
 /* minuti accesa, dal piu' corto al piu' lungo / minutes on, shortest to longest */
 export const DURATE = { g: [35, 95], c: [20, 50], n: [12, 40], b: [5, 14], p: [3, 8], e: [10, 30] };
 /* quanto e' probabile ogni stanza nelle varie fasce / how likely each kind of room is */
